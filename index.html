@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Thực hành tạo bảng HTML</title>
+</head>
+<body>
+
+    <table border="1" cellspacing="0" cellpadding="8">
+        <!-- Tiêu đề lớn của bảng -->
+        <tr>
+            <th colspan="4" style="color: blue;">ĐIỂM CUỐI KỲ</th>
+        </tr>
+        
+        <!-- Hàng tiêu đề các cột -->
+        <tr style="color: blue;">
+            <th rowspan="2">Họ tên</th>
+            <th colspan="2">Điểm</th>
+            <th rowspan="2">Ghi chú</th>
+        </tr>
+        <tr style="color: blue;">
+            <th>Lý thuyết</th>
+            <th>Thực hành</th>
+        </tr>
+
+        <!-- Dữ liệu hàng 1 -->
+        <tr>
+            <td>Nguyễn Văn A</td>
+            <td>8.0</td>
+            <td>9.0</td>
+            <td rowspan="2" bgcolor="#ffffcc" align="center"><b>Đạt</b></td>
+        </tr>
+
+        <!-- Dữ liệu hàng 2 -->
+        <tr>
+            <td>Trần Thị B</td>
+            <td>7.5</td>
+            <td>8.0</td>
+        </tr>
+
+        <!-- Dữ liệu hàng 3 -->
+        <tr>
+            <td>Nguyễn Văn A</td>
+            <td>5.0</td>
+            <td>4.0</td>
+            <td align="center"><b>KhôngĐạt</b></td>
+        </tr>
+    </table>
+
+</body>
+</html>
